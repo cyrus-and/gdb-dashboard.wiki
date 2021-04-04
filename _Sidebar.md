@@ -11,6 +11,7 @@
   - [Use additional GDB plugins](Use-additional-GDB-plugins)
   - [Use other GDB front ends](Use-other-GDB-front-ends)
 # Troubleshooting
+  - [Continue from the breakpoint command list](Continue-from-the-breakpoint-command-list)
   - [Fix Unicode errors](Fix-Unicode-errors)
   - [Obtain the Python version used by GDB](Obtain-the-Python-version-used-by-GDB)
   - [Run on Windows](Run-on-Windows)
