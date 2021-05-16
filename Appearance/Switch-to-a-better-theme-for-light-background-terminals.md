@@ -1,4 +1,4 @@
-The following snipped can be placed in a configuration file, e.g.,  `~/.gdbinit.d/theme`, and provides an alternative theme more suitable to be used with light background terminals.
+The following snipped can be placed in a [configuration file][], and provides an alternative theme more suitable to be used with light background terminals.
 
 ```
 dashboard -style style_selected_1 '47;1'
@@ -22,5 +22,6 @@ dashboard -style syntax_highlighting 'xcode'
 
 This theme has been adapted from a [suggestion][1] by [Stefan Tauner][2].
 
+[configuration file]: Use-personal-configuration-files
 [1]: https://github.com/cyrus-and/gdb-dashboard/issues/174#issuecomment-557663811
 [2]: https://github.com/stefanct

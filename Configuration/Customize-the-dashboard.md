@@ -11,6 +11,7 @@ dashboard source -style height 20
 
 Note how the colors are specified using [ANSI][] sequences. For example setting a style to `1;31` produces `^[[1;31m`, which will result in displaying the text red (`31`) and bright (`1`). To disable the ANSI output set the `dashboard -style ansi` to `False`.
 
-These settings are usually tweaked live from a GDB session then written to a configuation file for persistence, the `dashboard -configuration` command can be used to display or save the customized attributes so far. Files in the `~/.gdbinit.d/` directory are parsed at startup.
+These settings are usually tweaked live from a GDB session then written to a [configuration file][] for persistence, the `dashboard -configuration` command can be used to display or save the customized attributes so far.
 
 [ANSI]: https://en.wikipedia.org/wiki/ANSI_escape_code#SGR_parameters
+[configuration file]: Use-personal-configuration-files

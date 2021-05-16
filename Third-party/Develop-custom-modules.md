@@ -77,7 +77,7 @@ class Notes(Dashboard.Module):
         }
 ```
 
-To use the above just save it in a Python file, say `notes.py`, inside `~/.gdbinit.d/`. The following commands will be available (together with the corresponding help):
+To use the above just save it as a [configuration file][]. The following commands will be available (together with the corresponding help):
 
 ```
 dashboard notes
@@ -86,3 +86,5 @@ dashboard notes drop
 dashboard notes clear
 dashboard notes -style timestamp
 ```
+
+[configuration file]: Use-personal-configuration-files
