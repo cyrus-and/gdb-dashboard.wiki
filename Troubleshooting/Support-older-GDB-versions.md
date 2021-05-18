@@ -4,7 +4,7 @@ If it is **really** impossible to use an up-to-date version, the following scrip
 
 ```shell
 mkdir -p ~/.gdbinit.d/
-wget 'https://sourceware.org/git/gitweb.cgi?p=binutils-gdb.git;a=blob_plain;f=gdb/python/lib/gdb/FrameDecorator.py' -O ~/.gdbinit.d/FrameDecorator.py
+wget 'https://sourceware.org/git/gitweb.cgi?p=binutils-gdb.git;a=blob_plain;f=gdb/python/lib/gdb/FrameDecorator.py;hb=4bd8fc3a1362970d9800a263987af8093798338b' -O ~/.gdbinit.d/FrameDecorator.py
 sed -i '1s/^/python gdb.COMPLETE_EXPRESSION = gdb.COMPLETE_SYMBOL\n/' .gdbinit
 sed -i "s/gdb_breakpoint.temporary/None/g" .gdbinit
 cat >>~/.gdbinit <<EOF
