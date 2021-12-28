@@ -7,6 +7,7 @@
   - [Setup project configurations](Setup-project-configurations)
   - [Use personal configuration files](Use-personal-configuration-files)
 # Third party
+  - [Develop custom commands](Develop-custom-commands)
   - [Develop custom modules](Develop-custom-modules)
   - [Use additional GDB plugins](Use-additional-GDB-plugins)
   - [Use other GDB front ends](Use-other-GDB-front-ends)
