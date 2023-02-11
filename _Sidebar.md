@@ -16,6 +16,7 @@
   - [Fix Unicode errors](Fix-Unicode-errors)
   - [Obtain the Python version used by GDB](Obtain-the-Python-version-used-by-GDB)
   - [Run on Windows](Run-on-Windows)
+  - [Support architectures different from x86](Support-architectures-different-from-x86)
   - [Support older GDB versions](Support-older-GDB-versions)
 # Usage
   - [Decide when the dashboard should appear](Decide-when-the-dashboard-should-appear)
