@@ -2,7 +2,7 @@ It may be convenient to define preconfigured *profiles* triggered by a GDB comma
 
 ```
 define my-source-profile
-  dashboard -layout source expression stack variables
+  dashboard -layout source expressions stack variables
   dashboard source -style height 20
 end
 
